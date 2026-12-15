@@ -135,7 +135,7 @@ Synthetic data distributions may influence customer behaviour, profitability, in
 
 ## Author
 
-**Dalia Dias**
+**Dalia Robin Dias**
 
 MSc Business Analytics  
 University College Dublin – Michael Smurfit Graduate Business School
