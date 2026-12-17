@@ -1,9 +1,9 @@
 
-# ZARA – Commercial, Merchandising & Inventory Intelligence
+# Commercial, Merchandising & Inventory Intelligence
 
 ## Project Overview
 
-An independent, end-to-end retail business intelligence project designed to simulate ZARA's commercial performance, merchandising strategy, inventory management, customer behaviour and product returns.
+An independent, end-to-end retail business intelligence project designed to simulate any brands commercial performance, merchandising strategy, inventory management, customer behaviour and product returns.
 
 The project integrates 25,000 synthetic sales transactions into an interactive Power BI analytics solution to support data-driven retail decision-making.
 
@@ -129,7 +129,7 @@ Analyses customer purchasing behaviour, loyalty tiers, age groups, product retur
 
 This project uses synthetic retail data created exclusively for educational and portfolio purposes.
 
-The results do not represent actual ZARA or Inditex commercial performance. This project is independent and is not affiliated with or endorsed by ZARA or Inditex.
+The results do not represent any brand or Inditex commercial performance. This project is independent and is not affiliated with or endorsed by ZARA or Inditex.
 
 Synthetic data distributions may influence customer behaviour, profitability, inventory and return patterns. All business recommendations require validation using actual operational data before implementation.
 
