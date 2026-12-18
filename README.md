@@ -129,11 +129,11 @@ Analyses customer purchasing behaviour, loyalty tiers, age groups, product retur
 
 This project uses synthetic retail data created exclusively for educational and portfolio purposes.
 
-The results do not represent any brand or Inditex commercial performance. This project is independent and is not affiliated with or endorsed by ZARA or Inditex.
+The results do not represent any brand or Inditex commercial performance. This project is independent and is not affiliated with or endorsed by any brand.
 
 Synthetic data distributions may influence customer behaviour, profitability, inventory and return patterns. All business recommendations require validation using actual operational data before implementation.
 
-## Author
+## Author 
 
 **Dalia Robin Dias**
 
