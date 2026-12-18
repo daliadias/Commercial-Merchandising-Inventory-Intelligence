@@ -138,6 +138,6 @@ Synthetic data distributions may influence customer behaviour, profitability, in
 **Dalia Robin Dias**
 
 MSc Business Analytics  
-University College Dublin – Michael Smurfit Graduate Business School
+University College Dublin - Michael Smurfit Graduate Business School 
 
 Interests: Business Intelligence, Data Analytics, Commercial Analytics, Retail and Fashion Analytics.
