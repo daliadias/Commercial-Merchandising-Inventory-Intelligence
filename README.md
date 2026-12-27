@@ -130,7 +130,7 @@ Analyses customer purchasing behaviour, loyalty tiers, age groups, product retur
 This project uses synthetic retail data created exclusively for educational and portfolio purposes.
 
 The results do not represent any brand or Inditex commercial performance. This project is independent and is not affiliated with or endorsed by any brand.
-
+The synthetic dataset produces a 100% repeat customer rate across the full reporting period. This reflects the structure of the generated data rather than realistic retail customer retention behaviour. Additionally, historical selling SKUs may exceed currently active SKUs because the two metrics represent different reporting scopes.
 Synthetic data distributions may influence customer behaviour, profitability, inventory and return patterns. All business recommendations require validation using actual operational data before implementation.
 
 ## Author 
