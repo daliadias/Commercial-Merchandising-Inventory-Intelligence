@@ -3,9 +3,9 @@
 
 ## Project Overview
 
-An independent, end-to-end retail business intelligence project designed to simulate any brands commercial performance, merchandising strategy, inventory management, customer behaviour and product returns.
+An independent, end-to-end retail business intelligence project designed to simulate the commercial performance, merchandising strategy, inventory management, customer behaviour and product returns of a multinational fashion retailer.
 
-The project integrates 25,000 synthetic sales transactions into an interactive Power BI analytics solution to support data-driven retail decision-making.
+The project integrates 25,000 synthetic sales transactions into an interactive Power BI analytics solution to support data-driven retail decision-making across six European markets.
 
 ## Project Objectives
 
