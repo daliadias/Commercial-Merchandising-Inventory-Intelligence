@@ -48,25 +48,25 @@ The project integrates 25,000 synthetic sales transactions into an interactive P
 
 Provides a comprehensive overview of commercial performance across product categories, countries, sales channels and reporting periods.
 
-![Executive Dashboard](Executive-Dashboard.png)
+![Executive Dashboard](executive-dashboard.png)
 
 ## Dashboard 2 – Merchandising Dashboard
 
 Evaluates SKU productivity, product profitability, collection performance and the relationship between discounting and gross profit margins.
 
-![Merchandising Dashboard](Merchandising%20Dashboard.png)
+![Merchandising Dashboard](merchandising-dashboard.png)
 
 ## Dashboard 3 – Inventory Dashboard
 
 Monitors closing stock, inventory valuation, dead stock, overstock exposure and stock availability.
 
-![Inventory Dashboard](Inventory%20Dashboard.png)
+![Inventory Dashboard](inventory-dashboard.png)
 
 ## Dashboard 4 – Customer & Returns Dashboard
 
 Analyses customer purchasing behaviour, loyalty tiers, age groups, product return reasons and refund exposure.
 
-![Customer Returns Dashboard](Customer%20Returns%20Dashboard.png)
+![Customer & Returns Dashboard](customer-returns-dashboard.png)
 
 ## Key Business Findings
 
