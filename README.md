@@ -68,6 +68,12 @@ Analyses customer purchasing behaviour, loyalty tiers, age groups, product retur
 
 ![Customer & Returns Dashboard](Customer%20and%20returns%20dashboard.png)
 
+## Business Insights & Recommendations
+
+Translates commercial, merchandising, inventory and customer analytics into actionable business recommendations.
+
+![Business Insights and Recommendations](Business%20Insights%20and%20Recommendations.png)
+
 ## Key Business Findings
 
 ### Commercial Performance
