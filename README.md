@@ -54,7 +54,7 @@ Provides a comprehensive overview of commercial performance across product categ
 
 Evaluates SKU productivity, product profitability, collection performance and the relationship between discounting and gross profit margins.
 
-![Merchandising Dashboard](Merchandising%20daashboard.png)
+![Merchandising Dashboard](Merchandising%20dashboard.png)
 
 ## Dashboard 3 – Inventory Dashboard
 
